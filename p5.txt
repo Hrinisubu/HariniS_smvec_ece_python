@@ -1,0 +1,13 @@
+12.
+n =int(input("Enter the number:"))
+t = int(input())
+n = abs(n)
+count = 0
+if n == 0 and t == 0:
+    count = 1
+while n>0:
+    digit = n % 10
+    if digit == t:
+        count +=1
+    n//=10
+print(count)
